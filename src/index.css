@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --ie-orange: #F36B21;
+  --ie-orange-hover: #DC5A14;
+  --ie-charcoal: #17191D;
+  --ie-charcoal-elevated: #202329;
+  --ie-charcoal-border: #2D3139;
+  --ie-white: #FFFFFF;
+  --ie-surface: #F5F6F7;
+  --ie-surface-muted: #EBEDF0;
+  --ie-border: #DFE2E6;
+  --ie-text-muted: #555B66;
+  --ie-text-muted-dark: #A6ACB8;
+}
+
+@layer base {
+  html {
+    font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+    color: var(--ie-charcoal);
+    background-color: var(--ie-white);
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+  }
+
+  button, a, input, select, textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision architectural slant derived from the official InfraEvents IE geometric mark */
+.ie-slant-mask-right {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 48px) 100%, 0 100%);
+}
+
+.ie-slant-mask-left {
+  clip-path: polygon(48px 0, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "InfraEvents",
+  "description": "Integrated event infrastructure, specialist event kitchens, and coordinated delivery for major events across Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
